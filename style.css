@@ -1,0 +1,223 @@
+/* loading fonts */
+@font-face {
+  font-family: static;
+  src: url(Static.ttf);
+}
+@font-face {
+  font-family: digital-disco;
+  src: url(DigitalDisco.ttf);
+}
+
+/* body */
+body{
+    
+    background-color: black;
+    color: #c979d2;
+    margin: 0;
+    
+}
+body h1{
+  font-family: digital-disco;
+}
+body h2{
+  font-family: digital-disco;
+}
+body h3{
+  font-family: digital-disco;
+}
+body h4{
+  font-family: digital-disco;
+}
+body p{
+  font-family: digital-disco;
+  font-size: 1.2em;
+}
+body ul{
+  font-family: digital-disco;
+  font-size: 1.2em;
+}
+.home-hero{
+  background-image: url(images/pattern-7865999_640.jpg);
+  background-size: cover;
+}
+.home-hero h1{
+  text-align: center;
+  padding-top: 20px;
+  font-family: digital-disco;
+  color: rgb(255, 255, 255);
+  text-shadow: -2px -2px 0 #000, 2px -2px 0 #000,
+  -2px 2px 0 #000, 2px 2px 0 #000;       
+}
+
+/* header */
+header h1{
+  text-align: center;
+  font-family: static;
+  font-size: 6em;
+}
+
+/* links */
+a:link{
+  color: purple;
+}
+a:visited{
+  color: purple ;
+}
+a:hover{
+  color: violet;
+}
+a:active{
+  color: lavender;
+
+  text-decoration: none;
+}
+
+/* navigation */ 
+nav{
+    background: #120613 ;
+
+    border: purple 3px solid;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;  
+}
+nav .logo{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100px;
+  padding: 0;
+}
+nav ul{
+  list-style-type:none ;
+  text-align: center;
+  /* fix later so its centered automatically without using a margin*/
+  margin: 2% auto;
+  padding: 0;
+}
+nav li{ 
+  display: inline-block;
+  width: 130px;
+  padding: 5px;
+  border-radius: 30px;
+  border: 5px solid #c979d2;
+  margin: 10px;
+  
+}
+nav h3{
+  display: inline;
+  text-align: center;
+  
+}
+nav a:link{
+  color: #c979d2;
+}
+nav a:visited{
+  color: #c979d2 ;
+}
+nav a:hover{
+  color: violet;
+}
+nav a:active{
+  color: lavender;
+}
+nav a{
+  text-decoration: none;
+}
+nav .col-sm-1{
+  align-items: center;
+}
+/* main */
+main{
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+  text-align: center;
+}
+main ul{
+  text-align: left;
+  list-style-position: inside;
+}
+.home-photo{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  min-width: 200px;
+  max-width: 300px;
+  height: auto;
+  border: 3px solid #c979d2;
+  border-radius: 20px;
+}
+/* main specifically for resume page */
+.resume-main{
+  text-align: center;
+}
+.resume-main h2{
+  padding: 10px;
+}
+.resume-main ul{
+  list-style-position: inside;
+}
+.resume-main .row{
+  border-bottom: 3px solid #c979d2;
+  padding: 10px;
+}
+/* images for portfolio*/
+.p-main{
+  max-width: 100%;
+  margin: 3px;
+}
+.img-l{
+  display: block;
+  float: left;
+  max-width: 200px;
+  max-height: auto;
+  padding: 5px;
+}
+.img-r{
+  display: block;
+  float: right;
+  max-width: 200px;
+  max-height: auto;
+  padding: 5px;
+}
+/*footer*/
+footer{
+  font-family: digital-disco;
+  text-align: center;
+  background-color: black;
+}
+.footer-bar{
+    background: #120613 ;
+    border: purple 3px solid;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px; 
+}
+.footer-width{
+  display: block;
+  max-width: 800px;
+  margin:auto;
+  padding: 10px;
+}
+footer .container-fluid{
+  border-left: purple 3px solid;
+  border-right: purple 3px solid;
+}
+/* CSS without a media query-- applies to all sizes unless overridden*/
+h1 {
+  font-size: 4em;
+}
+
+/* CSS Adjustments for Tablets */
+@media only screen and (max-width: 1024px) {
+  h1{
+    font-size: 2em;
+  }
+}
+
+/* CSS Adjustments for Smartphones */
+@media only screen and (max-width: 768px){
+  h1{
+    font-size: 1.5em;
+  }
+}
+  
